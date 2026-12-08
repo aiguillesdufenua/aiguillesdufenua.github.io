@@ -85,9 +85,9 @@ const MONTRES = [
     mouvement: { fr: "Seiko NH35A", en: "Seiko NH35A" },
     lexique: ["automatique", "verre-saphir", "plongee"],
     photos: [
-      //{ src: "images/montre-001-1.jpg", alt: { fr: "La montre vue de face dans son élement océan.", en: "The watch, front view." } },
-      //{ src: "images/montre-001-2.jpg", alt: { fr: "La montre dans l'élément du Fenua.", en: "The watch, front view in Fenua nature." } },
-      //{ src: "images/montre-001-3.jpg", alt: { fr: "Le dos de la montre.", en: "The watch, back view." } },
+      { src: "images/montre-003-1.jpg", alt: { fr: "La montre vue de face dans son élement.", en: "The watch, front view." } },
+      { src: "images/montre-003-2.jpg", alt: { fr: "La montre avec sa soeur.", en: "The watch with her sister." } },
+      { src: "images/montre-003-3.jpg", alt: { fr: "Le dos de la montre.", en: "The watch, back view." } },
     ],
     composants: [
       { nom: { fr: "Boîtier", en: "Case" },      valeur: { fr: "Acier, 40 mm", en: "Steel, 40 mm" } },
@@ -96,12 +96,12 @@ const MONTRES = [
       { nom: { fr: "Bracelet", en: "Strap" },    valeur: { fr: "Acier", en: "Stainless Steel" } },
     ],
     histoire: {
-      fr: "A venir, projet de montre de couple.\n\nHerenui signifie grand amour en tahitien.",
-      en: "In progress, part of couple watch project.\n\nHerenui means big love in tahitian."
+      fr: "Projet de montre de couple pour Noël 2026. Deux montres sur le thème du coucher de soleil sur lagon en Polynésie avec l'être cher.\n\nHerenui signifie grand amour en tahitien, Mărō signifie requin.",
+      en: "Part of couple watch project for Christmas 2026. Two watches on the theme of lagoon sunset in Polynesia with the dear love.\n\nHerenui means big love in tahitian, Mărō means shark."
     },
     appris: {
-      fr: "En cours d'apprentissage.",
-      en: "Learning in progress."
+      fr: "Concevoir un design sur un thème précis et que fabriquer deux montres en même temps n'est pas recommandé.",
+      en: "Designing a watch on a specfic theme and the fact that making two watches simultaneously is not a good idea."
     }
   },
   {
@@ -111,9 +111,9 @@ const MONTRES = [
     mouvement: { fr: "Seiko NH35A", en: "Seiko NH35A" },
     lexique: ["automatique", "verre-saphir", "dress"],
     photos: [
-      //{ src: "images/montre-001-1.jpg", alt: { fr: "La montre vue de face dans son élement océan.", en: "The watch, front view." } },
-      //{ src: "images/montre-001-2.jpg", alt: { fr: "La montre dans l'élément du Fenua.", en: "The watch, front view in Fenua nature." } },
-      //{ src: "images/montre-001-3.jpg", alt: { fr: "Le dos de la montre.", en: "The watch, back view." } },
+      { src: "images/montre-002-1.jpg", alt: { fr: "La montre vue de face dans son élement.", en: "The watch, front view." } },
+      { src: "images/montre-002-2.jpg", alt: { fr: "La montre avec sa soeur.", en: "The watch with her sister." } },
+      { src: "images/montre-002-3.jpg", alt: { fr: "Le dos de la montre.", en: "The watch, back view." } },
     ],
     composants: [
       { nom: { fr: "Boîtier", en: "Case" },      valeur: { fr: "Acier, 36 mm", en: "Steel, 36 mm" } },
@@ -122,12 +122,12 @@ const MONTRES = [
       { nom: { fr: "Bracelet", en: "Strap" },    valeur: { fr: "Acier", en: "Stainless Steel" } },
     ],
     histoire: {
-      fr: "A venir, projet de montre de couple.\n\nHereiti signifie petit amour en tahitien.",
-      en: "In progress, part of couple watch project.\n\nHereiti means little love in tahitian."
+      fr: "Projet de montre de couple pour Noël 2026. Deux montres sur le thème du coucher de soleil sur lagon en Polynésie avec l'être cher.\n\nHereiti signifie petit amour en tahitien, Honu signifie tortue.",
+      en: "Part of couple watch project for Christmas 2026. Two watches on the theme of lagoon sunset in Polynesia with the dear love.\n\nHereiti means little love in tahitian, Honu means turtle."
     },
     appris: {
-      fr: "En cours d'apprentissage.",
-      en: "Learning in progress."
+      fr: "Concevoir un design sur un thème précis et que fabriquer deux montres en même temps n'est pas recommandé.",
+      en: "Designing a watch on a specfic theme and the fact that making two watches simultaneously is not a good idea."
     }
   },
   {
