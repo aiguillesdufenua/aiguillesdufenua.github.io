@@ -152,8 +152,8 @@ const MONTRES = [
       en: "In progress, project.\n\nTehani no te mou’a means the love from the mountain in tahitian."
     },
     appris: {
-      fr: "En cours d'apprentissage.",
-      en: "Learning in progress."
+      fr: "Le mouvement initialement prévu est arrivé cassé au niveau de l'axe de l'aiguille des secondes. Toujours vérifier le matériel. Aussi j'ai du faire par deux fois la pose des aiguilles pour régler finement le changement de date.",
+      en: "The expected movement has been shipped broken on the second hands axis. Always check parts. I had to set the hands twice in order to finely tune the date change function."
     }
   },
   {
@@ -178,8 +178,8 @@ const MONTRES = [
       en: "In progress, project.\n\nPoe Iti means little pearl in tahitian."
     },
     appris: {
-      fr: "En cours d'apprentissage.",
-      en: "Learning in progress."
+      fr: "Gérer les aiguilles avec un cadran qui a des index en relief.",
+      en: "Manage hand with dial with large indexes."
     }
   },
 
